@@ -1,0 +1,10 @@
+*.class
+*.jfr
+*.hprof
+*.log
+out/
+target/
+.idea/
+.vscode/
+.env
+.DS_Store
